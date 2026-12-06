@@ -1,54 +1,55 @@
-<div align="center">
+![Banner](banner.png)
+> *Independent client-side web app to calculate Italian tax codes (Codice Fiscale) and run reverse analysis.*
 
-  <h1>🔥 CF-LAB // CALCOLO CODICE FISCALE 🔥</h1>
-  <p><em>Client-Side Web App // Italian Tax Code Generator &amp; Reverse Analyzer</em></p>
+[![Status](https://img.shields.io/badge/STATUS-ACTIVE-success?style=for-the-badge&logo=none)](https://github.com/Seneoo)
+[![Platform](https://img.shields.io/badge/PLATFORM-WEB_APP-blue?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/Seneoo)
+[![Languages](https://img.shields.io/badge/LANGUAGES-VANILLA_JS-orange?style=for-the-badge)](https://github.com/Seneoo)
+[![License](https://img.shields.io/badge/LICENSE-PROPRIETARY-red?style=for-the-badge)](https://github.com/Seneoo)
 
-  <hr style="border: 2px solid #FF3D5F; width: 50%;">
+---
 
-  <br>
+## 🌐 About This Project / Informazioni sul Progetto
+- **[EN]:** Calcolo Codice Fiscale (CF-Lab) is an independent, privacy-first client-side web application developed by Giuseppe Caldarola (Seneoo) to calculate Italian tax codes from personal details and perform reverse analysis on existing 16-character codes, directly in the browser without external servers.
 
-  <!-- BADGE ANIMATI DI PRESENTAZIONE -->
-  <p>
-    <img src="https://img.shields.io/badge/STATUS-ACTIVE-success?style=for-the-badge&logo=none" alt="Status">
-    <img src="https://img.shields.io/badge/LANGUAGE-HTML5%2FCSS3%2FJS-blue?style=for-the-badge" alt="Tech">
-    <img src="https://img.shields.io/badge/ARCHITECTURE-CLIENT--SIDE%20VANILLA%20JS-orange?style=for-the-badge" alt="Architecture">
-  </p>
+- **[IT]:** Calcolo Codice Fiscale (CF-Lab) è una web app client-side indipendente sviluppata da Giuseppe Caldarola (Seneoo) per calcolare il codice fiscale italiano dai dati anagrafici ed eseguire l'analisi inversa su codici da 16 caratteri, elaborando tutto localmente nel browser senza server esterni.
 
-</div>
+---
 
-<br>
+## ⚡ Main Features / Funzionalità Principali
+- **Direct Calculation & Validation / Calcolo Diretto e Validazione:**
 
-<div style="background: #0f1015; color: #fff; padding: 30px; border-left: 8px solid #FF3D5F; font-family: monospace; box-shadow: 8px 8px 0px #F2BB13;">
-  <h2 style="color: #F2BB13; text-transform: uppercase; margin-top: 0;">🌐 ABOUT THIS REPOSITORY / INFORMAZIONI SUL PROGETTO</h2>
-  <p><b>[EN]:</b> Welcome to the official source code of <b>CF-Lab (Calcolo Codice Fiscale)</b>. This project is an independent, privacy-first web application built to compute Italian tax codes from personal data and perform reverse analysis on existing 16-character codes. Developed in pure HTML5, CSS3, and Vanilla JavaScript with a custom ruled-paper aesthetic, dynamic light/dark theme transitions, and lazy-loaded sharded archives.</p>
-  <p><b>[IT]:</b> Benvenuto nel codice sorgente ufficiale di <b>CF-Lab (Calcolo Codice Fiscale)</b>. Questo progetto è una web app indipendente e orientata alla privacy per calcolare il codice fiscale dai dati anagrafici ed effettuare l'analisi inversa su codici da 16 caratteri. Sviluppata in HTML5, CSS3 e Vanilla JavaScript con un'estetica personalizzata effetto carta/quaderno a righe, transizioni animate tra tema chiaro/scuro e archivi caricati in modo differito.</p>
-</div>
+- *[EN]:* Generates the 16-character tax code with real-time format/date checks, character counters, one-click clipboard copy, and separate autocomplete for first names, last names, Italian municipalities, foreign states, and cadastral codes.
+- *[IT]:* Genera il codice fiscale a 16 caratteri con controlli in tempo reale su formato e date, contatori di caratteri, copia rapida negli appunti e suggerimenti separati per nome, cognome, comuni italiani, Stati esteri e codici catastali.
 
-<br>
+- **Reverse Analysis & Sharded Archives / Analisi Inversa e Archivi Differiti:**
 
-<div style="background: #f9f9f9; color: #111; padding: 30px; border: 2px solid #111; box-shadow: 8px 8px 0px #000;">
-  <h3 style="text-transform: uppercase; margin-top: 0; color: #FF3D5F;">⚡ CORE HIGHLIGHTS / PUNTI CHIAVE</h3>
-  <ul>
-    <li><b>Direct Calculation / Calcolo Diretto:</b> Generates the 16-character tax code with real-time field validation, character counters, one-click clipboard copy, and separate autocomplete for first names, last names, Italian municipalities, foreign states, and cadastral codes (<code>data/comuni.js</code>). / Genera il codice fiscale con controlli in tempo reale, contatori di caratteri, copia rapida e suggerimenti separati per nome, cognome, comuni italiani, Stati esteri e codici catastali.</li>
-    <li><b>Reverse Analysis / Analisi Inversa:</b> Validates code format, omocodia substitutions, and control character to decode gender, birth date, and birthplace, dynamically loading sharded name and surname archives (<code>data/nomi.js</code> &amp; <code>data/n/*.js</code>) with manual input fallback. / Verifica formato, omocodie e carattere di controllo per ricavare sesso, data e luogo di nascita, caricando su richiesta gli archivi frammentati di nomi e cognomi con inserimento manuale alternativo.</li>
-    <li><b>UI &amp; Interactive Architecture / Interfaccia e Architettura:</b> Ruled-paper panels with red margin lines, animated city skyline backdrop, circular theme switch (View Transitions API), canvas-generated brand mark and favicon, subtle Web Audio loading cue, session-only history, and formatted PDF print layout. / Pannelli effetto quaderno con righe e margine laterale, sfondo animato, selettore giorno/notte con transizione circolare, marchio e favicon generati su canvas, breve suono di caricamento, cronologia di sessione e stampa PDF impaginata.</li>
-    <li><b>Privacy &amp; Local Setup / Privacy e Avvio in Locale:</b> 100% client-side execution inside the browser (independent informational tool, not affiliated with Agenzia delle Entrate). Run locally via <code>python -m http.server 8000</code> and open <code>http://localhost:8000</code> to enable deferred JS dataset loading. / Elaborazione interamente nel browser (strumento informativo indipendente, non affiliato all'Agenzia delle Entrate). Per il caricamento differito dei dataset locali, avvia con <code>python -m http.server 8000</code> su <code>http://localhost:8000</code>.</li>
-  </ul>
-</div>
+- *[EN]:* Validates syntax, omocodia substitutions, and control characters to decode gender, birth date, and birthplace, dynamically lazy-loading sharded name and surname datasets with a manual input fallback.
+- *[IT]:* Verifica sintassi, sostituzioni per omocodia e carattere di controllo per ricavare sesso, data e luogo di nascita, caricando in modo differito gli archivi frammentati di nomi e cognomi con inserimento manuale alternativo.
 
-<br>
+- **Ruled-Paper UI & Theme Switcher / Interfaccia Quaderno e Cambio Tema:**
 
-<div align="center">
-  <p><b>🔗 LINKS &amp; CONTACTS</b></p>
-  <a href="https://github.com/Seneoo" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-  <a href="https://linktr.ee/giuscald" target="_blank">
-    <img src="https://img.shields.io/badge/Linktree-38BDF8?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree">
-  </a>
-  <a href="mailto:seneo.community@outlook.com">
-    <img src="https://img.shields.io/badge/Email-FF3D5F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</div>
+- *[EN]:* Custom notebook/paper surfaces with ruled lines and margin borders, animated skyline backdrop, circular animated day/night theme switcher (View Transitions API + local storage), canvas-drawn brand mark/favicon, and a subtle Web Audio cue.
+- *[IT]:* Superfici effetto carta/quaderno con righe e margine laterale, sfondo animato, selettore giorno/notte con transizione circolare e salvataggio in local storage, marchio/favicon su canvas e breve suono discreto di caricamento.
 
-<br>
+- **Session History & PDF Print / Cronologia di Sessione e Stampa PDF:**
+
+- *[EN]:* Temporary in-session history placed below results, informational modals for privacy and official duplicate services, and a clean PDF print layout with brand mark, site URL, and disclaimers.
+- *[IT]:* Cronologia temporanea della sessione posizionata sotto i risultati, modali informative per privacy e servizi ufficiali di duplicato, e stampa PDF impaginata con marchio, URL del sito e note informative.
+
+- **Responsive Design & Local Setup / Design Responsive e Avvio in Locale:**
+
+- *[EN]:* Fluid layout optimized for desktop and touch devices. Run locally with `python -m http.server 8000` (`http://localhost:8000`) to allow deferred JavaScript dataset loading.
+- *[IT]:* Layout fluido ottimizzato per desktop e dispositivi touch. Per l'avvio in locale con caricamento differito dei dataset JavaScript, esegui `python -m http.server 8000` e apri `http://localhost:8000`.
+
+---
+
+## 🛠️ Tech Stack / Tecnologie Utilizzate
+- **HTML5 & CSS3:** Semantic markup, CSS grid/flexbox, custom properties, `@property` animations, ruled-paper gradients, View Transitions API, and dedicated `@media print` styling.
+- **JavaScript (ES6+):** Vanilla JS (`script.js`) handling tax code encoding/decoding, dynamic script/shard loading (`data/comuni.js`, `data/nomi.js`, `data/n/*.js`), Canvas API, Web Audio API, and `localStorage` without external frameworks.
+
+---
+
+## 🔗 Links & Contacts
+[![Linktree](https://img.shields.io/badge/Linktree-38BDF8?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/giuscald)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gius.cald)
+[![Revolut](https://img.shields.io/badge/Revolut-Donations-%230075EB?style=for-the-badge&logo=revolut&logoColor=white)](https://revolut.me/caldarola08)
