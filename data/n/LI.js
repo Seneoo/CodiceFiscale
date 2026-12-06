@@ -1,0 +1,1 @@
+DNW.L.I={"IAX":"Ia~70|Ïã~7|Ïa~6","IAA":"Iaa~1","IAE":"Iae~1","IAO":"Iao~990","IAU":"Iau~359","IEX":"Øie~97|Ie~16|Ié~12","IEE":"Iee~1030","IEI":"Iei~66","IEO":"Ieo~34","IIX":"Ii~404","IIA":"Iia~1","IIE":"Iie~22","III":"Iii~40","IIO":"Iio~47","IIU":"Iiu~27","IOA":"Ioa~14","IOI":"Ioi~84","IOO":"Ioo~1","IOU":"Iou~43","IUX":"Iu~617|Łiu~19","IUI":"Iui~22","IOX":"Ïö~7"};

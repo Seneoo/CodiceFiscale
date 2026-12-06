@@ -1,0 +1,1 @@
+DNW.F.I={"IAA":"Iaa~1U","IAE":"Iae~11U","IAO":"Iao~223U|Iaoiao~34F","IAU":"Iau~41U","IEX":"Ie~166U|Iė~16U","IIX":"Điđi~65U|Ii~30U|Əıi~24M","IIA":"Iia~92F","IIE":"Iie~67U","IIU":"Iiue~13F","IOI":"Ioi~75U","IUX":"Iu~107U","IAX":"Iða~98F|Îłä~41M|İa~25F|İå~20F"};
